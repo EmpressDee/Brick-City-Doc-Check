@@ -3,6 +3,11 @@
 Take a photo of a landlord's letter and get a plain-language verdict (green / yellow / red), a read-aloud button, and a ready-to-send reply letter, in English, Spanish, or Portuguese. Built for Newark, NJ tenants.
 
 > **The AI reads and explains. Plain code makes the legal call.** Nothing is stored.
+> 
+
+https://github.com/user-attachments/assets/002879e9-e968-45e1-af0f-dc3e5b4af228
+
+
 
 ## What's new in Phase 2: Brick and Neon
 
